@@ -4,6 +4,7 @@ Esta Wiki tiene como objetivo explicar la arquitectura backend diseñada y como 
 * [Instalación](https://github.com/abeldevelop/backend-architecture/wiki/Instalacion)
 * [Parent Poms](https://github.com/abeldevelop/backend-architecture/wiki/Parent-Poms)
 * [Arquetipos Maven](https://github.com/abeldevelop/backend-architecture/wiki/Arquetipos-Maven)
+* [Librerías](https://github.com/abeldevelop/backend-architecture/wiki/Librerias)
 * [Servidores](https://github.com/abeldevelop/backend-architecture/wiki/Servidores)
 * [Servicios](https://github.com/abeldevelop/backend-architecture/wiki/Servicios)
 * [Aplicaciones creadas](https://github.com/abeldevelop/backend-architecture/wiki/Aplicaciones-creadas)
