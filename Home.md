@@ -13,3 +13,7 @@ La arquitectura tendrá una única versión que sera la heredada del parent pom.
 
 ### [Releases](https://github.com/abeldevelop/backend-architecture/wiki/Releases)
 * [1.0.0-SNAPSHOT](https://github.com/abeldevelop/backend-architecture/wiki/Release-1.0.0)
+
+
+### Aspectos generales de la arquitectura
+* Toda entidad debe extender de la clase BaseEntity, BaseEntityWithAudit o BaseEntityWithAuditAndVersion
