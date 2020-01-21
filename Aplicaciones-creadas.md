@@ -1,0 +1,1 @@
+Descripción de las Aplicaciones creadas con la arquitectura
