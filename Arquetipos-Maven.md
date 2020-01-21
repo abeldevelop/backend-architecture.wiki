@@ -1,0 +1,2 @@
+Descripción de los arquetipos
+
