@@ -1,4 +1,7 @@
-Con el parent pom lo que conseguiremos es gestionar todas las versiones de las de las librerías utilizadas, así como la versión y configuración de los plugins
+El código fuente se encuentra en el siguiente [repositorio](https://github.com/abeldevelop/parent-pom)
+
+
+Con el parent pom lo que conseguiremos es gestionar todas las versiones de las de las librerías utilizadas, así como la versión y configuración de los plugins.
 
 # Tabla de contenidos
 * **[Configuración de plugins utilizados](#configuración-de-plugins-utilizados)**
