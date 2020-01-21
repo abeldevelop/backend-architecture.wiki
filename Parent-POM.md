@@ -17,7 +17,7 @@ Con el parent pom lo que conseguiremos es gestionar todas las versiones de las d
 Se ha añadido el execution **build-info** añadiendo la property **parentPomVersion** con el valor de **parent-pom.version** para que pueda ser consultada a través de **actuator** en el endpoint */actuator/info*
 
 ### jacoco-maven-plugin
-Se ha configurado para que un proyecto maven no compile si no tiene un 90% de cobertura.
+Se ha configurado para que un proyecto maven no compile si no tiene un **90%** de cobertura.
 
 
 ## Versiones
