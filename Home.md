@@ -4,6 +4,7 @@ La arquitectura tendrá una única versión que sera la heredada del parent pom.
 
 ### Paginas de referencia
 * [Instalación](https://github.com/abeldevelop/backend-architecture/wiki/Instalacion)
+* [Aspectos generales de la Arquitectura](https://github.com/abeldevelop/backend-architecture/wiki/Aspectos-generales-de-la-arquitectura)
 * [Parent Poms](https://github.com/abeldevelop/backend-architecture/wiki/Parent-Poms)
 * [Arquetipos Maven](https://github.com/abeldevelop/backend-architecture/wiki/Arquetipos-Maven)
 * [Librerías](https://github.com/abeldevelop/backend-architecture/wiki/Librerias)
@@ -14,11 +15,3 @@ La arquitectura tendrá una única versión que sera la heredada del parent pom.
 ### [Releases](https://github.com/abeldevelop/backend-architecture/wiki/Releases)
 * [1.0.0-SNAPSHOT](https://github.com/abeldevelop/backend-architecture/wiki/Release-1.0.0)
 
-
-### Aspectos generales de la arquitectura
-#### General
-* Todo proyecto maven debe tener un **90%** de cobertura para que compile
-
-#### Modelo de datos
-* Toda tabla de base de datos tiene como clave primaria un integer autoincremental
-* Toda entidad debe extender de la clase BaseEntity, BaseEntityWithAudit o BaseEntityWithAuditAndVersion
