@@ -4,6 +4,7 @@ A continuación se detallan los aspectos generales de la arquitectura
 * [Modelo de datos](#modelo-de-datos)
 * [Excepciones](#excepciones)
 * [Paginación](#paginación)
+* [Capa servicio](#capa-servicio)
 
 ## General
 * Todo proyecto maven debe tener un **90%** de cobertura para que compile
@@ -25,3 +26,6 @@ A continuación se detallan los aspectos generales de la arquitectura
 * Para hablar con la capa de servicio se debe utilizar en la entrada el objeto PaginationAndSortIn
 * Para hablar con la capa de servicio se debe utilizar en la salida el objeto PaginationResult
 * El recurso de paginación devuelto en la capa controladora debe ser PaginationResponseResource
+
+## Capa servicio
+* Todo servicio debe heredar de CommonService ya que dispone de utilidades comunes
