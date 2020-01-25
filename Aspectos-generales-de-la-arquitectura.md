@@ -5,7 +5,7 @@ A continuación se detallan los aspectos generales de la arquitectura
 
 ## Modelo de datos
 * Toda tabla de base de datos tiene como clave primaria un bigint autoincremental
-* Toda entidad debe extender de la clase BaseEntity, BaseEntityWithAudit o BaseEntityWithAuditAndVersion
+* Toda entidad debe extender de la clase BaseEntity o BaseEntityWithAudit
 
 ## Excepciones
 * Existe un AbelDevelopExceptionHandler que hereda del ResponseEntityExceptionHandler de Spring
