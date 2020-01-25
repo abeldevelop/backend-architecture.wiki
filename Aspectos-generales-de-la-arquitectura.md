@@ -1,5 +1,10 @@
 A continuación se detallan los aspectos generales de la arquitectura
 
+* [General](#general)
+* [Modelo de datos](#modelo-de-datos)
+* [Excepciones](#excepciones)
+* [Paginación](#paginacion)
+
 ## General
 * Todo proyecto maven debe tener un **90%** de cobertura para que compile
 
@@ -14,3 +19,5 @@ A continuación se detallan los aspectos generales de la arquitectura
 * Si ha excepciones checked (es decir las que obligar capturar o poner throw en el método, deben convertirse a una de las excepciones existentes en los paquetes indicados anteriormente o una crear una nueva (que hereden de una excepción de las indicadas)
 * Si se desean crear nuevas excepciones deben heredar de las excepciones existentes en los paquetes anteriores
 * Si se desea crear un exception handler debe heredar de AbelDevelopExceptionHandler y solo capturar las excepciones nuevas creadas.
+
+## Paginación
