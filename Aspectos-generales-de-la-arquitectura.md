@@ -3,7 +3,7 @@ A continuación se detallan los aspectos generales de la arquitectura
 * [General](#general)
 * [Modelo de datos](#modelo-de-datos)
 * [Excepciones](#excepciones)
-* [Paginación](#paginacion)
+* [Paginación](#paginación)
 
 ## General
 * Todo proyecto maven debe tener un **90%** de cobertura para que compile
