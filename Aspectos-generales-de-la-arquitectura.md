@@ -21,3 +21,7 @@ A continuación se detallan los aspectos generales de la arquitectura
 * Si se desea crear un exception handler debe heredar de AbelDevelopExceptionHandler y solo capturar las excepciones nuevas creadas.
 
 ## Paginación
+* En las búsquedas con paginación, la primera pagina debe ser 1
+* Para hablar con la capa de servicio se debe utilizar en la entrada el objeto PaginationAndSortIn
+* Para hablar con la capa de servicio se debe utilizar en la salida el objeto PaginationResult
+* El recurso de paginación devuelto en la capa controladora debe ser PaginationResponseResource
