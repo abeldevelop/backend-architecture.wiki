@@ -20,8 +20,8 @@ La arquitectura tendrá una única versión que sera la heredada del parent pom.
 #### Servidores
 
 | servidor | puerto |
-| ------ | ------ | ------ |
-| discovery-server | 8761 |
+| ------ | ------ |
+| pendiente | pendiente |
 
 #### Servicios de la arquitectura 
 
