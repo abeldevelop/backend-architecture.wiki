@@ -8,7 +8,7 @@ Para crear un nuevo servicio:
       1. En catalog: Seleccionar: _Nexus Indexer_
       1. En la tabla de abajo seleccionar el arquetipo con el _groupId_: `com.abeldevelop.architecture` y _artifacId_: `service-archetype`
       1. Pulsamos en next
-   1. En la siguiente ventana (los valores en **negrita** reemplazar por los que correspondan)
+   1. En la siguiente ventana _(los valores en **negrita** reemplazar por los que correspondan)_
       1. groupId: com.abeldevelop.blog
       1. artifactId: **blog-category**
       1. version: **0.0.1-SNAPSHOT**
