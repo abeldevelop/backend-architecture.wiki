@@ -16,3 +16,21 @@ La arquitectura tendrá una única versión que sera la heredada del parent pom.
 ### [Releases](https://github.com/abeldevelop/backend-architecture/wiki/Releases)
 * [1.0.0-SNAPSHOT](https://github.com/abeldevelop/backend-architecture/wiki/Release-1.0.0)
 
+### Listado de puertos
+#### Servidores
+
+| servidor | puerto |
+| ------ | ------ | ------ |
+| discovery-server | 8761 |
+
+#### Servicios de la arquitectura 
+
+| servidor | puerto |
+| ------ | ------ |
+| pendiente | pendiente |
+
+#### Servicios de aplicaciones
+
+| servidor | puerto |
+| ------ | ------ |
+| pendiente | pendiente |
