@@ -9,3 +9,7 @@ Para la instalación de la arquitectura se deben seguir los siguientes pasos
 ### 1.2 Compilación de las Librerias
 1. Clonamos la librería [common-library](https://github.com/abeldevelop/common-library)
 2. Ejecutar el comando: `mvn clean install`
+
+### 1.3 Compilación de los Starters
+1. Clonamos la librería [starters](https://github.com/abeldevelop/starters)
+2. Ejecutar el comando: `mvn clean install`
