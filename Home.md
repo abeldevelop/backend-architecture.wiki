@@ -11,6 +11,7 @@ La arquitectura tendrá una única versión que sera la heredada del parent pom.
 * [Librerías](https://github.com/abeldevelop/backend-architecture/wiki/Librerias)
 * [Servidores](https://github.com/abeldevelop/backend-architecture/wiki/Servidores)
 * [Servicios](https://github.com/abeldevelop/backend-architecture/wiki/Servicios)
+* [Config Repository](https://github.com/abeldevelop/config-repository)
 * [Aplicaciones creadas](https://github.com/abeldevelop/backend-architecture/wiki/Aplicaciones-creadas)
 
 ### [Releases](https://github.com/abeldevelop/backend-architecture/wiki/Releases)
