@@ -23,6 +23,7 @@ La arquitectura tendrá una única versión que sera la heredada del parent pom.
 | servidor | puerto | repositorio |
 | ------ | ------ | ------ |
 | discovery-server | 8761 | [link](https://github.com/abeldevelop/discovery-server) |
+| config-server | 8888 | [link](https://github.com/abeldevelop/config-server) |
 
 #### Servicios de la arquitectura 
 
