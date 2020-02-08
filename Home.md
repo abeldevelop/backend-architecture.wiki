@@ -30,6 +30,7 @@ La arquitectura tendrá una única versión que sera la heredada del parent pom.
 | servicio | puerto | repositorio |
 | ------ | ------ | ------ |
 | labels-and-errors-service | 8001 | [link](https://github.com/abeldevelop/labels-and-errors) |
+| applications-service | 8002 | [link](https://github.com/abeldevelop/applications-service) |
 
 #### Servicios de aplicaciones
 
