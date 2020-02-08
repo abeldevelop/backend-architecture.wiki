@@ -1,9 +1,9 @@
 Para la instalación de la arquitectura se deben seguir los siguientes pasos
 
-1. [Compilación](#Compilación)
-1. [Ejecución](#Ejecución)
+1. [Compilación](#1.Compilación)
+1. [Ejecución](#2.Ejecución)
 
-## 1 - Compilación
+## 1.Compilación
 
 ### 1.1 Compilación del Arquetipo
 1. Clonamos la librería [service-archetype](https://github.com/abeldevelop/service-archetype)
@@ -22,4 +22,4 @@ Para la instalación de la arquitectura se deben seguir los siguientes pasos
 2. Ejecutar el comando: `mvn clean install`
 
 
-## 2 - Ejecución
+## 2.Ejecución
