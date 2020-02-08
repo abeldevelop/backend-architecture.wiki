@@ -1,7 +1,7 @@
 Para la instalación de la arquitectura se deben seguir los siguientes pasos
 
-1. [Compilación](#1.Compilación)
-1. [Ejecución](#2.Ejecución)
+1. [Compilación](#1Compilación)
+1. [Ejecución](#2Ejecución)
 
 ## 1.Compilación
 
